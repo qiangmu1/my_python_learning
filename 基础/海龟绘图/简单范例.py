@@ -1,0 +1,21 @@
+import turtle
+import turtle as t
+t.speed(1)
+turtle.goto(100,100)
+turtle.goto(100,-100)
+turtle.goto(-100,-100)
+turtle.goto(-100,100)
+turtle.goto(0,0)
+t.penup()
+
+t.goto(-30,100)
+t.pendown()
+t.left(90)
+t.circle(-120,180)
+t.circle(360,70)
+t.left(38)
+t.circle(360,70)
+t.circle(120,180)
+t.penup()
+t.goto(0,0)
+t.penup()
